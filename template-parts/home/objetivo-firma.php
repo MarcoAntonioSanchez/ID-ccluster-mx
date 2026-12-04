@@ -18,7 +18,7 @@
             </span>
         </div>
         <!-- TITLE -->
-        <h2 class="ccluster-section-heading text-start md:text-center">
+        <h2 class="ccluster-section-header__title text-start md:text-center">
             Garantizar la <span class="text-secondary">estabilidad</span> jurídica,<br />
             la <span class="text-secondary">protección</span> del patrimonio corporativo<br />
             y la <span class="text-secondary">trascendencia</span> del sector empresarial
