@@ -2368,6 +2368,14 @@ html {
   .ccluster-proximo-curso {
     @apply px-6;
   }
+  .ccluster-proximo-curso__accordion-tab {
+    @apply min-h-10 gap-1;
+    @apply px-3 py-2;
+    @apply text-base;
+  }
+  .ccluster-proximo-curso__accordion-icon {
+    @apply h-3 w-3;
+  }
   /* STREAMING */
   .ccluster-proxima-transmision {
     @apply px-6;
