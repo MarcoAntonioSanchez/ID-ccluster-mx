@@ -2337,7 +2337,7 @@ html {
     @apply grid-cols-1;
   }
   .ccluster-tendencia-legal__statement-text {
-    @apply text-start;
+    @apply text-center;
   }
   .ccluster-tendencia-legal__pillars {
     @apply grid-cols-1 gap-6;
