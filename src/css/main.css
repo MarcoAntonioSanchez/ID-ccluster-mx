@@ -2312,6 +2312,19 @@ html {
   .ccluster-ecosistema-soluciones__slide-intro {
     @apply flex-col;
   }
+  .ccluster-ecosistema-soluciones__slide-image {
+    @apply h-full w-auto;
+  }
+  .ccluster-ecosistema-soluciones__includes-list {
+    @apply grid-cols-1;
+  }
+  .ccluster-ecosistema-soluciones__includes-icon {
+    width: 18px;
+    height: 18px;
+  }
+  .ccluster-ecosistema-soluciones__includes-text {
+    @apply text-xs leading-4;
+  }
   /* COMPARATIVE */
   .ccluster-comparativo__table {
     @apply flex-col;
