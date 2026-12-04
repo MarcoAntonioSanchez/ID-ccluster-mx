@@ -142,18 +142,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -211,18 +199,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -280,18 +256,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -349,18 +313,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -418,18 +370,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -487,18 +427,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -556,18 +484,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
@@ -625,18 +541,6 @@
                     <div class="ccluster-equipo__partner-footer">
                         <div class="ccluster-equipo__partner-divider"></div>
                         <div class="ccluster-equipo__partner-footer-content">
-                            <!-- ACCORDION TRIGGER -->
-                            <button
-                                type="button"
-                                class="ccluster-equipo__partner-more">
-                                <img
-                                    src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-arrows-expand-primary.png"
-                                    alt=""
-                                    class="ccluster-equipo__partner-more-icon">
-                                <span>
-                                    Ver más
-                                </span>
-                            </button>
                             <!-- SOCIALS -->
                             <div class="ccluster-equipo__partner-socials">
                                 <a href="#" class="ccluster-equipo__social" aria-label="LinkedIn">
