@@ -141,7 +141,7 @@
         </div>
 
         <!-- RIGHT: EVENT COVER -->
-        <div class="ccluster-proximo-evento__cover order-1 md:order-2">
+        <div class="ccluster-proximo-evento__cover order-1 md:order-2 js-scroll-reveal">
             <div
                 class="ccluster-proximo-evento__cover-overlay"
                 aria-hidden="true"></div>

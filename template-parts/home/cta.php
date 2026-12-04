@@ -33,7 +33,7 @@
 
             <a
                 href="mailto:contacto@ccluster.mx"
-                class="ccluster-cta__link">
+                class="ccluster-cta__link js-scroll-reveal">
                 <span>contacto@ccluster.mx</span>
 
                 <span
