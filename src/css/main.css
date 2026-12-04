@@ -2312,6 +2312,9 @@ html {
   .ccluster-ecosistema-soluciones__slide-intro {
     @apply flex-col;
   }
+  .ccluster-ecosistema-soluciones__slide-title {
+    @apply w-full min-h-[75px];
+  }
   .ccluster-ecosistema-soluciones__includes-overlay {
     background: linear-gradient(
       0deg,
