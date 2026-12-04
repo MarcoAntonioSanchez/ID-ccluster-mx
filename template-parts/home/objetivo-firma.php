@@ -32,7 +32,7 @@
     </div>
     <!-- OBJECTIVES GRID -->
     <div class="ccluster-objetivo-firma__grid">
-        <div class="ccluster-objetivo-firma__item">
+        <div class="ccluster-objetivo-firma__item js-scroll-reveal">
             <div class="ccluster-objetivo-firma__item-header">
                 <img
                     src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-firm-goal-checklist-icon.png"
@@ -49,7 +49,7 @@
                 antes de que se materialicen.
             </p>
         </div>
-        <div class="ccluster-objetivo-firma__item">
+        <div class="ccluster-objetivo-firma__item js-scroll-reveal">
             <div class="ccluster-objetivo-firma__item-header">
                 <img
                     src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-firm-goal-checklist-icon.png"
@@ -66,7 +66,7 @@
                 Financiero Mexicano.
             </p>
         </div>
-        <div class="ccluster-objetivo-firma__item">
+        <div class="ccluster-objetivo-firma__item js-scroll-reveal">
             <div class="ccluster-objetivo-firma__item-header">
                 <img
                     src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-firm-goal-checklist-icon.png"
@@ -83,7 +83,7 @@
                 y trascendencia generacional.
             </p>
         </div>
-        <div class="ccluster-objetivo-firma__item">
+        <div class="ccluster-objetivo-firma__item js-scroll-reveal">
             <div class="ccluster-objetivo-firma__item-header">
                 <img
                     src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-firm-goal-checklist-icon.png"
