@@ -2328,6 +2328,15 @@ html {
   .ccluster-ecosistema-soluciones__includes-text {
     @apply text-xs leading-4;
   }
+  .ccluster-ecosistema-soluciones__arrow {
+    @apply fixed top-[105px];
+  }
+  .ccluster-ecosistema-soluciones__arrow--prev {
+    @apply left-0;
+  }
+  .ccluster-ecosistema-soluciones__arrow--next {
+    @apply right-0;
+  }
   /* COMPARATIVE */
   .ccluster-comparativo__table {
     @apply flex-col;
