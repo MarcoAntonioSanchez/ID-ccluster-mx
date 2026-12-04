@@ -2376,6 +2376,10 @@ html {
   .ccluster-proximo-evento {
     @apply px-6;
   }
+  /* COVERAGE */
+  .ccluster-coverage__inner {
+    @apply grid grid-cols-1;
+  }
 }
 @media (max-width: 480px) {
   .ccluster-nuestra-historia__event {
