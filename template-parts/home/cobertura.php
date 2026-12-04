@@ -71,7 +71,7 @@
         <div class="ccluster-coverage__media">
             <div class="ccluster-coverage__image">
                 <img
-                    src="https://stage.ccluster.mx/wp-content/uploads/2026/12/mexico-map-ccluster-locations-match.png"
+                    src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-mexico-nodes-network-map.png"
                     alt="Mapa de México redes de nodos"
                     class="ccluster-coverage__media-image">
             </div>
