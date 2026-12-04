@@ -2392,6 +2392,9 @@ html {
   .ccluster-coverage__item-title {
     @apply text-base;
   }
+  .ccluster-coverage__media {
+    @apply mt-10;
+  }
 }
 @media (max-width: 480px) {
   .ccluster-nuestra-historia__event {
