@@ -135,7 +135,7 @@ $history_title = get_post_meta(
     <!-- BOTTOM ROW -->
     <div class="ccluster-nuestra-historia__stats mt-8">
         <!-- VALUE -->
-        <article class="ccluster-nuestra-historia__stat ccluster-nuestra-historia__stat--value">
+        <article class="ccluster-nuestra-historia__stat ccluster-nuestra-historia__stat--value js-scroll-reveal">
             <?php
             $value_label = get_post_meta(
                 get_the_ID(),

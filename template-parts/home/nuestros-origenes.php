@@ -45,7 +45,7 @@
             <img
                 src="https://stage.ccluster.mx/wp-content/uploads/2026/08/cyd-consultores-logo2x-header.png"
                 alt="Compliance Cluster"
-                class="ccluster-nuestros-origenes__logo">
+                class="ccluster-nuestros-origenes__logo js-scroll-reveal">
         </div>
         <div class="ccluster-nuestros-origenes__item ccluster-nuestros-origenes__item--media">
             <img

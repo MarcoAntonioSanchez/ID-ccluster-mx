@@ -2244,7 +2244,7 @@ html.is-ready .js-scroll-reveal.is-visible {
     @apply border-none;
   }
   .ccluster-nuestros-origenes__logo {
-    @apply min-h-[180px];
+    @apply min-h-[180px] h-[180px] max-h-[180px];
   }
   /* OUR STORY */
   .ccluster-alianzas__grid .ccluster-nuestra-historia__event {
@@ -2254,9 +2254,11 @@ html.is-ready .js-scroll-reveal.is-visible {
   .ccluster-nuestra-historia__stats {
     grid-template-columns: repeat(1, minmax(0, 1fr));
   }
-  .ccluster-nuestra-historia__stat--value,
-  .ccluster-nuestra-historia__stat--strength {
-    @apply h-[425px];
+  .ccluster-nuestra-historia__stats {
+    .ccluster-nuestra-historia__stat--value,
+    .ccluster-nuestra-historia__stat--strength {
+      @apply h-[400px];
+    }
   }
   /* PRINCIPLES */
   .ccluster-principios__header {
