@@ -32,38 +32,38 @@
             </div>
             <div class="flex flex-col gap-5">
                 <div class="flex gap-5 items-center ccluster-coverage-location__option selected" onclick="markLocation('one');">
-                    <div><img class="h-[35px] w-[35px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
+                    <div><img class="h-[35px] w-[35px] sm:h-[25px] sm:w-[25px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
                     <div>
                         <h3 class="ccluster-coverage__item-title">CDMX e Hidalgo</h3>
                     </div>
                 </div>
                 <div class="flex gap-5 items-center ccluster-coverage-location__option" onclick="markLocation('two');">
-                    <div><img class="h-[35px] w-[35px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
+                    <div><img class="h-[35px] w-[35px] sm:h-[25px] sm:w-[25px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
                     <div>
                         <h3 class="ccluster-coverage__item-title">Coahuila y Tamaulipas</h3>
                     </div>
                 </div>
                 <div class="flex gap-5 items-center ccluster-coverage-location__option" onclick="markLocation('three');">
-                    <div><img class="h-[35px] w-[35px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
+                    <div><img class="h-[35px] w-[35px] sm:h-[25px] sm:w-[25px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
                     <div>
                         <h3 class="ccluster-coverage__item-title">Tabasco y Chiapas</h3>
                     </div>
                 </div>
                 <div class="flex gap-5 items-center ccluster-coverage-location__option" onclick="markLocation('four');">
-                    <div><img class="h-[35px] w-[35px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
+                    <div><img class="h-[35px] w-[35px] sm:h-[25px] sm:w-[25px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
                     <div>
                         <h3 class="ccluster-coverage__item-title">Campeche y Mérida</h3>
                     </div>
                 </div>
                 <div class="flex gap-5 items-center ccluster-coverage-location__option" onclick="markLocation('five');">
-                    <div><img class="h-[35px] w-[35px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
+                    <div><img class="h-[35px] w-[35px] sm:h-[25px] sm:w-[25px] object-contain" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-coverage-location-icon.png" alt="Location Pin"></div>
                     <div>
                         <h3 class="ccluster-coverage__item-title">Baja California</h3>
                     </div>
                 </div>
             </div>
             <!-- ADDITIONAL PARAGRAPH -->
-            <p class="ccluster-coverage__statement-text mt-10 text-left">
+            <p class="ccluster-coverage__statement-text mt-10 sm:mb-10 text-left">
                 "Donde esté <span>su empresa</span>, ahí estamos <span>nosotros.</span>"
             </p>
         </div>
