@@ -35,7 +35,7 @@
                 <span class="ccluster-tendencia-legal__eyebrow">
                     ANTECEDENTES
                 </span>
-                <img class="max-w-80 mt-10" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-tendencia-legal-logo-img-primary.png" alt="Tendencia Legal Logo">
+                <img class="max-w-80 mt-10 js-scroll-reveal" src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-tendencia-legal-logo-img-primary.png" alt="Tendencia Legal Logo">
             </div>
             <div class="ccluster-tendencia-legal__story-content">
                 <div class="ccluster-tendencia-legal__story-block">
@@ -74,7 +74,7 @@
         </div>
         <!-- PILLARS -->
         <div class="ccluster-tendencia-legal__pillars">
-            <article class="ccluster-tendencia-legal__pillar">
+            <article class="ccluster-tendencia-legal__pillar js-scroll-reveal">
                 <div class="ccluster-tendencia-legal__pillar-icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-specialized-training-icon-secondary.png"
@@ -90,7 +90,7 @@
                     </p>
                 </div>
             </article>
-            <article class="ccluster-tendencia-legal__pillar">
+            <article class="ccluster-tendencia-legal__pillar js-scroll-reveal">
                 <div class="ccluster-tendencia-legal__pillar-icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-specialized-streaming-icon-secondary.png"
@@ -106,7 +106,7 @@
                     </p>
                 </div>
             </article>
-            <article class="ccluster-tendencia-legal__pillar">
+            <article class="ccluster-tendencia-legal__pillar js-scroll-reveal">
                 <div class="ccluster-tendencia-legal__pillar-icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-normative-updated-icon-secondary.png"
@@ -122,7 +122,7 @@
                     </p>
                 </div>
             </article>
-            <article class="ccluster-tendencia-legal__pillar">
+            <article class="ccluster-tendencia-legal__pillar js-scroll-reveal">
                 <div class="ccluster-tendencia-legal__pillar-icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-learning-community-icon-secondary.png"
