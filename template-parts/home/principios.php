@@ -114,7 +114,7 @@
                 true
             );
             ?>
-            <article class="ccluster-principios__card">
+            <article class="ccluster-principios__card js-scroll-reveal">
                 <?php if ($principio_icon) : ?>
                     <?php
                     echo wp_get_attachment_image(
