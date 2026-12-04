@@ -2315,8 +2315,8 @@ html {
   .ccluster-ecosistema-soluciones__includes-overlay {
     background: linear-gradient(
       0deg,
-      rgba(7, 19, 49, 1) 25%,
-      rgba(7, 19, 49, 1) 100%
+      rgba(7, 19, 49, 1) 0%,
+      rgba(7, 19, 49, 0.25) 100%
     );
   }
   .ccluster-ecosistema-soluciones__slide-description {
