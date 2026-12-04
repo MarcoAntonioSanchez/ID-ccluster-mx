@@ -1715,10 +1715,10 @@ html {
   position: relative;
 }
 .ccluster-coverage__image {
-  @apply w-full;
+  @apply w-full h-full;
 }
 .ccluster-coverage__media-image {
-  @apply block w-[100%] h-[100%] object-cover;
+  @apply block w-[100%] h-[100%] object-scale-down;
 }
 .ccluster-coverage__3d {
   position: absolute;
