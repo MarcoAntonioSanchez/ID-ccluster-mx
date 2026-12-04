@@ -34,7 +34,7 @@
             <!-- COLUMN 1 -->
             <div class="ccluster-comparativo__column">
                 <!-- HEAD 1 -->
-                <div class="ccluster-comparativo__column-header ccluster-comparativo__column-header--attribute">
+                <div class="ccluster-comparativo__column-header ccluster-comparativo__column-header--attribute js-scroll-reveal">
                     <span class="ccluster-section-header__badge__text uppercase mb-5">
                         Eje de Análisis
                     </span>
@@ -65,7 +65,7 @@
             <!-- COLUMN 2 -->
             <div class="ccluster-comparativo__column">
                 <!-- HEAD 2 -->
-                <div class="ccluster-comparativo__column-header ccluster-comparativo__column-header--cd">
+                <div class="ccluster-comparativo__column-header ccluster-comparativo__column-header--cd js-scroll-reveal">
                     <span class="ccluster-section-header__badge__text label-light uppercase mb-5">
                         Antecedente
                     </span>
@@ -96,7 +96,7 @@
             <!-- COLUMN 3 -->
             <div class="ccluster-comparativo__column">
                 <!-- HEAD 3 -->
-                <div class="ccluster-comparativo__column-header ccluster-comparativo__column-header--compliance">
+                <div class="ccluster-comparativo__column-header ccluster-comparativo__column-header--compliance js-scroll-reveal">
                     <span class="ccluster-section-header__badge__text label-light uppercase mb-5">
                         Evolución
                     </span>
