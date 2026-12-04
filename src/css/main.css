@@ -2221,6 +2221,9 @@ html {
   .ccluster-nuestros-origenes__item {
     @apply border-none;
   }
+  .ccluster-nuestros-origenes__logo {
+    @apply min-h-[180px];
+  }
   /* OUR STORY */
   .ccluster-alianzas__grid .ccluster-nuestra-historia__event {
     flex: 0 0 85%;
