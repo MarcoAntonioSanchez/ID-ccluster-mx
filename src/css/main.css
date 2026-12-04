@@ -960,7 +960,7 @@ html {
   @apply font-body text-sm leading-6 text-white;
 }
 .ccluster-ecosistema-soluciones__slide-image {
-  @apply block h-auto w-full object-cover;
+  @apply block h-full w-full object-scale-down;
 }
 .ccluster-ecosistema-soluciones__slide[hidden] {
   display: none !important;
@@ -2312,8 +2312,11 @@ html {
   .ccluster-ecosistema-soluciones__slide-intro {
     @apply flex-col;
   }
+  .ccluster-ecosistema-soluciones__slide-media {
+    @apply h-[500px];
+  }
   .ccluster-ecosistema-soluciones__slide-image {
-    @apply h-full w-auto;
+    @apply object-cover;
   }
   .ccluster-ecosistema-soluciones__includes-list {
     @apply grid-cols-1;
