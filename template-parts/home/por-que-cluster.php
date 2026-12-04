@@ -4,7 +4,7 @@
 <section id="model" class="ccluster-acordeones">
     <div class="ccluster-acordeones__inner">
         <!-- MEDIA -->
-        <div class="ccluster-acordeones__media">
+        <div class="ccluster-acordeones__media js-scroll-reveal">
             <img
                 src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-why-cluster-media-img-v2.png"
                 alt=""

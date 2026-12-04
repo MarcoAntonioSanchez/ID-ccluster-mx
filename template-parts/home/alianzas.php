@@ -31,7 +31,7 @@
         <!-- ALLIANCES -->
         <div class="ccluster-alianzas__grid">
             <!-- PARTNERSHIP 1 -->
-            <article class="ccluster-alianzas__item">
+            <article class="ccluster-alianzas__item js-scroll-reveal">
                 <div class="ccluster-alianzas__icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-CIPBC-Asesores-corporativos-logo-transparent-v2.png"
@@ -69,7 +69,7 @@
                 </div>
             </article>
             <!-- PARTNERSHIP 2 -->
-            <article class="ccluster-alianzas__item">
+            <article class="ccluster-alianzas__item js-scroll-reveal">
                 <div class="ccluster-alianzas__icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-ALDDA-Software-PLD-logo-transparent.png"
@@ -107,7 +107,7 @@
                 </div>
             </article>
             <!-- PARTNERSHIP -->
-            <article class="ccluster-alianzas__item">
+            <article class="ccluster-alianzas__item js-scroll-reveal">
                 <div class="ccluster-alianzas__icon">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-CEI-Consultores-empresariales-internacionales-logo-transparent-v2.png"
