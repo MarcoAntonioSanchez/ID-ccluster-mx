@@ -2316,7 +2316,7 @@ html {
     background: linear-gradient(
       0deg,
       rgba(7, 19, 49, 1) 0%,
-      rgba(7, 19, 49, 0.25) 100%
+      rgba(7, 19, 49, 0.5) 100%
     );
   }
   .ccluster-ecosistema-soluciones__slide-description {
@@ -2339,7 +2339,7 @@ html {
     @apply text-xs leading-4;
   }
   .ccluster-ecosistema-soluciones__arrow {
-    @apply fixed top-[105px];
+    @apply fixed top-[115px];
   }
   .ccluster-ecosistema-soluciones__arrow--prev {
     @apply left-0;
