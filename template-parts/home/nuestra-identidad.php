@@ -37,7 +37,7 @@
             </p>
         </div>
         <!-- MEDIA -->
-        <div class="ccluster-nuestra-identidad__media">
+        <div class="ccluster-nuestra-identidad__media js-scroll-reveal">
             <img
                 src="https://stage.ccluster.mx/wp-content/uploads/2026/11/ccluster-sustainable-evolution-arrow-nodes-img.png"
                 alt=""
