@@ -227,7 +227,7 @@ $ecosistema_servicios = [
 
                     </div>
                     <!-- SLIDE MEDIA -->
-                    <div class="ccluster-ecosistema-soluciones__slide-media">
+                    <div class="ccluster-ecosistema-soluciones__slide-media js-scroll-reveal">
                         <button
                             type="button"
                             class="ccluster-ecosistema-soluciones__arrow ccluster-ecosistema-soluciones__arrow--prev"
