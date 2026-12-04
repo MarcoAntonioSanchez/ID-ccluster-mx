@@ -9,7 +9,7 @@
     <div class="ccluster-proximo-curso__container">
 
         <!-- LEFT: COURSE COVER -->
-        <div class="ccluster-proximo-curso__cover">
+        <div class="ccluster-proximo-curso__cover js-scroll-reveal">
             <div
                 class="ccluster-proximo-curso__cover-overlay"
                 aria-hidden="true"></div>

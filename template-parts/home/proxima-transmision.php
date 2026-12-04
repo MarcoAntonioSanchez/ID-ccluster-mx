@@ -9,7 +9,7 @@
     <div class="ccluster-proxima-transmision__container">
 
         <!-- LEFT: TRANSMISSION COVER -->
-        <div class="ccluster-proxima-transmision__cover">
+        <div class="ccluster-proxima-transmision__cover js-scroll-reveal">
             <div class="ccluster-proxima-transmision__cover-overlay" aria-hidden="true"></div>
 
             <div class="ccluster-proxima-transmision__cover-content">
