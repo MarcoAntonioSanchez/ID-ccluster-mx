@@ -109,6 +109,28 @@
 html {
   scroll-behavior: smooth;
 }
+/* SCROLL REVEAL ANIMATION */
+html.is-ready .js-scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+}
+
+html.is-ready .js-scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  html.is-ready .js-scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
 /* SECTION HEADING */
 .ccluster-section-header {
   @apply flex flex-col gap-[50px] mb-6;

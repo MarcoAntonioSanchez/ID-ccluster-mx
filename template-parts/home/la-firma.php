@@ -104,7 +104,7 @@ $signature_role = get_post_meta(
                 );
             }
             ?>
-            <div class="ccluster-la-firma__experience">
+            <div class="ccluster-la-firma__experience js-scroll-reveal">
                 <?php
                 if ($stat_icon_id) {
                     echo wp_get_attachment_image(

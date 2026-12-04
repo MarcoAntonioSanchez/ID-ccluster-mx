@@ -812,6 +812,56 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  // SCROLL REVEAL ANIMATION
+  function initScrollReveal() {
+    // Select elements marked for scroll animation.
+    const revealElements = document.querySelectorAll(".js-scroll-reveal");
+
+    if (!revealElements.length) return;
+
+    // Enable animation styles only when JavaScript is available.
+    document.documentElement.classList.add("is-ready");
+
+    // Respect the user's motion preferences.
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+
+    if (prefersReducedMotion) {
+      revealElements.forEach((element) => {
+        element.classList.add("is-visible");
+      });
+
+      return;
+    }
+
+    // Observe elements as they enter the viewport.
+    const observer = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+
+          // Reveal the element.
+          entry.target.classList.add("is-visible");
+
+          // Animate each element only once.
+          observer.unobserve(entry.target);
+        });
+      },
+      {
+        threshold: 0.15,
+        rootMargin: "0px 0px -40px 0px",
+      },
+    );
+
+    revealElements.forEach((element) => {
+      observer.observe(element);
+    });
+  }
+
+  // SCROLL ANIMATION - ALL ELEMENTS
+  initScrollReveal();
+
   // PARTICLES - MAIN HERO
   initAlternativeParticles();
 
