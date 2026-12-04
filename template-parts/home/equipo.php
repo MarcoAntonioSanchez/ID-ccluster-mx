@@ -30,7 +30,7 @@
         </div>
         <!-- DIRECTOR -->
         <article class="ccluster-equipo__director">
-            <div class="ccluster-equipo__director-media">
+            <div class="ccluster-equipo__director-media js-scroll-reveal">
                 <!-- IMAGE -->
                 <img
                     src="https://stage.ccluster.mx/wp-content/uploads/2026/10/Carlos-Alberto-Perez-Macias-tiny-10302026-v2.png"
@@ -110,7 +110,7 @@
             <!-- PARTNER 1 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-mcruz-tiny.png"
                         alt="Michelle C."
@@ -164,7 +164,7 @@
             <!-- PARTNER 2 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-aayala-tiny.png"
                         alt="A. Ayala"
@@ -221,7 +221,7 @@
             <!-- PARTNER 3 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-placeholder-avatar-partner-one.png"
                         alt="Placeholder"
@@ -278,7 +278,7 @@
             <!-- PARTNER 4 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-rbarragan-tiny.png"
                         alt="E. Barragan"
@@ -335,7 +335,7 @@
             <!-- PARTNER 5 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-psolis-tiny.png"
                         alt="P. Solis"
@@ -392,7 +392,7 @@
             <!-- PARTNER 6 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-jrosas-tiny.png"
                         alt="J. Rosas"
@@ -449,7 +449,7 @@
             <!-- PARTNER 7 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-aaguirre-tiny.png"
                         alt="A. Aguirre"
@@ -506,7 +506,7 @@
             <!-- PARTNER 8 -->
             <article class="ccluster-equipo__partner">
                 <!-- MEDIA — 60% -->
-                <div class="ccluster-equipo__partner-media">
+                <div class="ccluster-equipo__partner-media js-scroll-reveal">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-cceballos-tiny.png"
                         alt="C. Ceballos"
