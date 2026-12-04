@@ -112,10 +112,10 @@ html {
 /* SCROLL REVEAL ANIMATION */
 html.is-ready .js-scroll-reveal {
   opacity: 0;
-  transform: translateY(40px);
+  transform: translateY(60px);
   transition:
-    opacity 700ms ease,
-    transform 700ms ease;
+    opacity 1100ms ease,
+    transform 1100ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html.is-ready .js-scroll-reveal.is-visible {
