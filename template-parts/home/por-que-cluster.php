@@ -28,7 +28,7 @@
                     </span>
                 </div>
                 <!-- TITLE -->
-                <h2 class="ccluster-section-heading mt-4">
+                <h2 class="ccluster-section-header__title mt-4">
                     ¿Por Qué un <span class="text-secondary">Cluster</span>?
                 </h2>
                 <!-- DESCRIPTION -->
