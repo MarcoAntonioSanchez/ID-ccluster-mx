@@ -2395,6 +2395,26 @@ html {
   .ccluster-coverage__media {
     @apply mt-10;
   }
+  .ccluster-coverage__3d.pin__a {
+    top: 41%;
+    left: 52%;
+  }
+  .ccluster-coverage__3d.pin__b {
+    top: 14%;
+    left: 50%;
+  }
+  .ccluster-coverage__3d.pin__c {
+    top: 53%;
+    left: 75%;
+  }
+  .ccluster-coverage__3d.pin__d {
+    top: 37%;
+    left: 84%;
+  }
+  .ccluster-coverage__3d.pin__e {
+    top: -5%;
+    left: 6%;
+  }
 }
 @media (max-width: 480px) {
   .ccluster-nuestra-historia__event {
