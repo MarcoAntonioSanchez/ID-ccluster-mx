@@ -2389,6 +2389,9 @@ html {
   .ccluster-coverage-location__option {
     @apply p-1;
   }
+  .ccluster-coverage__item-title {
+    @apply text-base;
+  }
 }
 @media (max-width: 480px) {
   .ccluster-nuestra-historia__event {
