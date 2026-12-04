@@ -90,7 +90,7 @@ $hero_background = $hero_background_id
                 <?php endif; ?>
             </div>
             <h1
-                class="ccluster-hero__sequence-item ccluster-hero__heading sm:px-6 md:px-none max-w-full md:max-w-2xl text-5xl md:text-9xl capitalize leading-tight md:leading-[150px] font-heading text-primary text-center md:text-start"
+                class="ccluster-hero__sequence-item ccluster-hero__heading sm:px-6 md:px-0 max-w-full md:max-w-2xl text-5xl md:text-9xl capitalize leading-tight md:leading-[150px] font-heading text-primary text-center md:text-start"
                 data-hero-sequence="heading">
                 <span class="text-secondary">Evoluciona</span> a Compliance Cluster
             </h1>
@@ -99,7 +99,7 @@ $hero_background = $hero_background_id
                 <div
                     class="ccluster-hero__sequence-group"
                     data-hero-sequence-group="description-cta">
-                    <p class="ccluster-hero__description sm:px-6 md:px-none mt-6 max-w-full md:max-w-xl text-2xl md:text-4xl leading-[40px] font-body text-center md:text-start"
+                    <p class="ccluster-hero__description sm:px-6 md:px-0 mt-6 max-w-full md:max-w-xl text-2xl md:text-4xl leading-[40px] font-body text-center md:text-start"
                         data-hero-sequence="description">
                         <?php echo esc_html($hero_description); ?>
                     </p>
