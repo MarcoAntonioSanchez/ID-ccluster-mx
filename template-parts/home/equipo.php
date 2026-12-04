@@ -112,7 +112,7 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-michelle-cruz-avatar-tiny-10302026-v2.png"
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-mcruz-tiny.png"
                         alt="Michelle C."
                         class="ccluster-equipo__partner-image">
                 </div>
@@ -178,8 +178,8 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-aracely-a-avatar-tiny-10302026-v2.png"
-                        alt=""
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-aayala-tiny.png"
+                        alt="A. Ayala"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
@@ -248,7 +248,7 @@
                 <div class="ccluster-equipo__partner-media">
                     <img
                         src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-placeholder-avatar-partner-one.png"
-                        alt=""
+                        alt="Placeholder"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
@@ -316,8 +316,8 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-roberto-e-barragan-t-avatar-tiny-10302026-v2.png"
-                        alt=""
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-rbarragan-tiny.png"
+                        alt="E. Barragan"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
@@ -385,8 +385,8 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-paola-solis-avatar-tiny-10302026-v2.png"
-                        alt=""
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-psolis-tiny.png"
+                        alt="P. Solis"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
@@ -454,8 +454,8 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-jessica-rosas-avatar-tiny-10302026-v2.png"
-                        alt=""
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-jrosas-tiny.png"
+                        alt="J. Rosas"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
@@ -523,8 +523,8 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-azucena-a-maldonado-avatar-tiny-10302026-v2.png"
-                        alt=""
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-aaguirre-tiny.png"
+                        alt="A. Aguirre"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
@@ -592,8 +592,8 @@
                 <!-- MEDIA — 60% -->
                 <div class="ccluster-equipo__partner-media">
                     <img
-                        src="https://stage.ccluster.mx/wp-content/uploads/2026/10/ccluster-claudia-a-ceballos-m-avatar-tiny-10302026-v2.png"
-                        alt=""
+                        src="https://stage.ccluster.mx/wp-content/uploads/2026/12/ccluster-avatar-cceballos-tiny.png"
+                        alt="C. Ceballos"
                         class="ccluster-equipo__partner-image">
                 </div>
                 <!-- CONTENT — 40% -->
