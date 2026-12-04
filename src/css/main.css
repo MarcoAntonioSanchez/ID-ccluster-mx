@@ -2377,8 +2377,17 @@ html {
     @apply px-6;
   }
   /* COVERAGE */
+  .ccluster-coverage {
+    @apply px-6;
+  }
   .ccluster-coverage__inner {
     @apply grid grid-cols-1;
+  }
+  .ccluster-coverage-location__option.selected {
+    @apply p-1;
+  }
+  .ccluster-coverage-location__option {
+    @apply p-1;
   }
 }
 @media (max-width: 480px) {
