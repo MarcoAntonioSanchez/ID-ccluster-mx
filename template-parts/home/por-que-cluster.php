@@ -47,11 +47,6 @@
                         <h3 class="ccluster-acordeones__item-title">
                             Sinergia Multisectorial
                         </h3>
-                        <span
-                            class="ccluster-acordeones__item-arrow"
-                            aria-hidden="true">
-                            ↑
-                        </span>
                     </div>
                     <div class="ccluster-acordeones__item-content">
                         <p>
@@ -60,7 +55,7 @@
                     </div>
                 </article>
                 <!-- ACCORDION 02 -->
-                <article class="ccluster-acordeones__item">
+                <article class="ccluster-acordeones__item is-open">
                     <div class="ccluster-acordeones__item-header">
                         <span class="ccluster-acordeones__item-number">
                             02
@@ -68,15 +63,15 @@
                         <h3 class="ccluster-acordeones__item-title">
                             Crecimiento Sustentado
                         </h3>
-                        <span
-                            class="ccluster-acordeones__item-arrow"
-                            aria-hidden="true">
-                            →
-                        </span>
+                    </div>
+                    <div class="ccluster-acordeones__item-content">
+                        <p>
+                            Alianzas que multiplican la capacidad instalada.
+                        </p>
                     </div>
                 </article>
                 <!-- ACCORDION 03 -->
-                <article class="ccluster-acordeones__item">
+                <article class="ccluster-acordeones__item is-open">
                     <div class="ccluster-acordeones__item-header">
                         <span class="ccluster-acordeones__item-number">
                             03
@@ -84,11 +79,11 @@
                         <h3 class="ccluster-acordeones__item-title">
                             Integración Académica
                         </h3>
-                        <span
-                            class="ccluster-acordeones__item-arrow"
-                            aria-hidden="true">
-                            →
-                        </span>
+                    </div>
+                    <div class="ccluster-acordeones__item-content">
+                        <p>
+                            Tendencia Legal, ahora un solo ambiente de capacitación dentro de Compliance Cluster.
+                        </p>
                     </div>
                 </article>
             </div>
