@@ -2,6 +2,10 @@
 @import "tailwindcss";
 @source "../../**/*.php";
 
+/* PAGES */
+/* MAIN STYLES */
+@import "./pages/privacy.css";
+
 /* FONTS */
 @font-face {
   font-family: "Inter";
